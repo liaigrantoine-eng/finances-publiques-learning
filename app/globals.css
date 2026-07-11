@@ -1,0 +1,38 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 0 0% 100%;
+  --foreground: 0 0% 7%;
+  --border: 220 16% 90%;
+  --input: 220 16% 90%;
+  --ring: 92 100% 37%;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #f5f6f7;
+  color: #111111;
+  font-family: Inter, Arial, sans-serif;
+}
+
+button,
+a,
+input,
+select {
+  outline-color: #66be00;
+  outline-offset: 3px;
+}
+
+.shape-grid {
+  background-image:
+    linear-gradient(rgba(102, 190, 0, 0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(102, 190, 0, 0.12) 1px, transparent 1px);
+  background-size: 34px 34px;
+}
