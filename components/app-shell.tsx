@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
-import { BarChart3, Gamepad2, Home, LogOut, Menu, ShieldCheck, UserRound } from "lucide-react";
+import { BarChart3, Gamepad2, Home, LogOut, Menu, MessageSquareText, ShieldCheck, UserRound } from "lucide-react";
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
@@ -13,6 +13,7 @@ const navItems = [
   { href: "/dashboard", label: "Accueil", icon: Home },
   { href: "/games", label: "Activités", icon: Gamepad2 },
   { href: "/results", label: "Mes résultats", icon: BarChart3 },
+  { href: "/feedback", label: "FeedBack", icon: MessageSquareText },
   { href: "/trainer", label: "Tableau de bord formateur", icon: ShieldCheck, trainerOnly: true },
   { href: "/profile", label: "Profil", icon: UserRound }
 ];
